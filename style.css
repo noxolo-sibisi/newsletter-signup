@@ -1,0 +1,209 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: hsl(234, 29%, 20%);  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+
+.card {
+  background-color: white;
+  border-radius: 2rem;
+  max-width: 900px;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  padding: 1.25rem;
+  gap: 2rem;
+  box-shadow: 0 20px 35px -10px rgba(0,0,0,0.2);
+}
+
+.card-left {
+  flex: 1;
+  padding: 1.5rem 0 1.5rem 1.8rem;
+}
+
+.card-left h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: hsl(234, 29%, 20%);
+  margin-bottom: 1.2rem;
+}
+
+.card-left p {
+  font-size: 1rem;
+  color: hsl(234, 29%, 20%);
+  line-height: 1.4;
+  margin-bottom: 1.5rem;
+}
+
+.checklist {
+  list-style: none;
+  margin-bottom: 2rem;
+}
+
+.checklist li {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+  color: hsl(234, 29%, 20%);
+}
+
+.checklist li::before {
+  content: url('assets/images/icon-list.svg');
+  display: inline-block;
+  width: 21px;
+  height: 21px;
+}
+
+.email-field {
+  margin-bottom: 1.5rem;
+}
+
+.label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: hsl(234, 29%, 20%);
+}
+
+.error-msg {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: hsl(4, 100%, 67%);
+  display: none;
+}
+
+#email {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  border: 1px solid hsl(0, 0%, 80%);
+  border-radius: 0.6rem;
+  font-size: 1rem;
+  font-family: inherit;
+  outline: none;
+  transition: 0.2s;
+}
+
+#email:focus {
+  border-color: hsl(234, 29%, 20%);
+}
+
+#email.error {
+  border-color: hsl(4, 100%, 67%);
+  background-color: rgba(255, 97, 85, 0.05);
+}
+
+button {
+  width: 100%;
+  background-color: hsl(234, 29%, 20%);
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, hsl(4, 100%, 67%), hsl(346, 100%, 61%));
+  box-shadow: 0 10px 20px rgba(255, 98, 87, 0.3);
+}
+
+.card-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.card-right img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+}
+
+
+.success-card {
+  background-color: white;
+  border-radius: 2rem;
+  max-width: 450px;
+  width: 100%;
+  padding: 2.5rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 35px -10px rgba(0,0,0,0.2);
+}
+
+.success-card img {
+  width: 55px;
+  margin-bottom: 2rem;
+}
+
+.success-card h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: hsl(234, 29%, 20%);
+  margin-bottom: 1rem;
+  line-height: 1.1;
+}
+
+.success-card p {
+  font-size: 1rem;
+  color: hsl(234, 29%, 20%);
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+
+@media (max-width: 800px) {
+  body {
+    padding: 0;
+    background-color:hsl(234, 29%, 20%);;
+  }
+  .card {
+    flex-direction: column-reverse;
+    padding: 0;
+    border-radius: 0;
+    max-width: 100%;
+  }
+  .card-right img {
+    border-radius: 0;
+    width: 100%;
+    object-fit: cover;
+  }
+  .card-left {
+    padding: 2rem 1.5rem;
+  }
+  .card-left h1 {
+    font-size: 2.5rem;
+  }
+  .success-card {
+    border-radius: 0;
+    min-height: 100vh;
+    justify-content: center;
+    padding: 2rem;
+  }
+  .success-card h1 {
+    font-size: 2.2rem;
+  }
+}
